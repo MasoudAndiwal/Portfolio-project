@@ -5,7 +5,7 @@ import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 import CanvasLoader from "../Loader";
 
 const Computers = ({ isMobile }) => {
-  const computer = useGLTF("./desktop_pc/scene.gltf");
+  const computer = useGLTF("/desktop_pc/scene.gltf");
 
   return (
     <mesh>
@@ -28,6 +28,9 @@ const Computers = ({ isMobile }) => {
     </mesh>
   );
 };
+
+// Preload the model for faster loading
+useGLTF.preload("/desktop_pc/scene.gltf");
 
 const ComputersCanvas = () => {
   const [isMobile, setIsMobile] = useState(false);

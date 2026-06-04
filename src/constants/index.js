@@ -8,21 +8,26 @@ import {
   html,
   css,
   reactjs,
-  redux,
   tailwind,
   nodejs,
   mongodb,
-  git,
-  figma,
-  docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
-  tripguide,
   threejs,
+  laravel,
+  nextjs,
+  php,
+  postgresql,
+  freelancer,
+  upwork,
+  fiverr,
+  truelancer,
+  portfolio3d,
+  aiInterview,
+  zoomClone,
+  canverso,
+  iphoneClone,
+  homeRental,
+  adminDashboard,
+  universityAuth,
 } from "../assets";
 
 export const navLinks = [
@@ -54,7 +59,7 @@ const services = [
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "API Integration",
     icon: creator,
   },
 ];
@@ -81,8 +86,8 @@ const technologies = [
     icon: reactjs,
   },
   {
-    name: "Redux Toolkit",
-    icon: redux,
+    name: "Next JS",
+    icon: nextjs,
   },
   {
     name: "Tailwind CSS",
@@ -101,70 +106,70 @@ const technologies = [
     icon: threejs,
   },
   {
-    name: "git",
-    icon: git,
+    name: "PHP",
+    icon: php,
   },
   {
-    name: "figma",
-    icon: figma,
+    name: "Laravel",
+    icon: laravel,
   },
   {
-    name: "docker",
-    icon: docker,
+    name: "PostgreSQL",
+    icon: postgresql,
   },
 ];
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: starbucks,
-    iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    title: "Full Stack Developer",
+    company_name: "Upwork",
+    icon: upwork,
+    iconBg: "#E6F4F1",
+    date: "2021 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developed and delivered 50+ web applications using React.js, Next.js, and Node.js for clients worldwide.",
+      "Built scalable REST APIs and integrated third-party services including payment gateways, authentication systems, and cloud services.",
+      "Implemented responsive designs with Tailwind CSS ensuring cross-browser compatibility and mobile-first approach.",
+      "Maintained 100% job success rate with consistent 5-star ratings through excellent communication and timely delivery.",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    title: "React & React Native Developer",
+    company_name: "Fiverr",
+    icon: fiverr,
+    iconBg: "#1DBF73",
+    date: "2022 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Created custom React and React Native applications with focus on performance optimization and user experience.",
+      "Specialized in API integration, connecting frontend applications with various backend services and databases.",
+      "Developed mobile applications using React Native with features like push notifications, offline storage, and real-time updates.",
+      "Achieved Level 2 Seller status with over 200 completed orders and excellent client satisfaction ratings.",
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    title: "Web Developer & API Specialist",
+    company_name: "Freelancer",
+    icon: freelancer,
+    iconBg: "#0E1724",
+    date: "2021 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Built full-stack applications using modern JavaScript frameworks including Next.js, React.js, and Electron.js.",
+      "Specialized in PHP and Laravel backend development with MySQL and PostgreSQL databases.",
+      "Integrated complex APIs including payment systems (Stripe, PayPal), social media APIs, and custom REST/GraphQL endpoints.",
+      "Delivered projects ranging from e-commerce platforms to SaaS applications with clean, maintainable code.",
     ],
   },
   {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
+    title: "Frontend & Backend Developer",
+    company_name: "Truelancer",
+    icon: truelancer,
+    iconBg: "#FFFFFF",
+    date: "2022 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developed responsive web applications with HTML5, CSS3, JavaScript, and modern frameworks like React and Next.js.",
+      "Created RESTful APIs and backend services using Node.js, Express, and Laravel frameworks.",
+      "Implemented authentication systems, database design, and server-side logic for various client projects.",
+      "Collaborated with international clients to deliver custom solutions meeting specific business requirements.",
     ],
   },
 ];
@@ -198,16 +203,162 @@ const testimonials = [
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "Portfolio 3D",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "A modern 3D portfolio website showcasing my development skills and projects. Features interactive 3D elements, smooth animations, and a responsive design built with React and Three.js.",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
+        name: "threejs",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwindcss",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "framer-motion",
+        color: "blue-text-gradient",
+      },
+    ],
+    image: portfolio3d,
+    source_code_link: "https://github.com/",
+  },
+  {
+    name: "AI Interview Platform",
+    description:
+      "An intelligent AI-powered interview platform designed to help candidates practice for job interviews. Features automated feedback, customizable interview scenarios, and performance analytics to improve interview skills.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "tailwindcss",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "firebase",
+        color: "green-text-gradient",
+      },
+      {
+        name: "vapi",
+        color: "blue-text-gradient",
+      },
+    ],
+    image: aiInterview,
+    source_code_link: "https://github.com/",
+  },
+  {
+    name: "Zoom Clone",
+    description:
+      "A zoom clone application built with Next.js and Node.js. Features real-time video conferencing, screen sharing and screen recording.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "tailwindcss",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "clerk",
+        color: "green-text-gradient",
+      },
+      {
+        name: "stream",
+        color: "blue-text-gradient",
+      },
+    ],
+    image: zoomClone,
+    source_code_link: "https://github.com/",
+  },
+  {
+    name: "Canverso",
+    description:
+      "An AI-powered learning platform that uses natural language processing to create personalized education paths and interactive learning experiences for students of all levels.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "tailwindcss",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "clerk",
+        color: "green-text-gradient",
+      },
+      {
+        name: "supabase",
+        color: "blue-text-gradient",
+      },
+    ],
+    image: canverso,
+    source_code_link: "https://github.com/",
+  },
+  {
+    name: "iPhone Clone",
+    description:
+      "A modern Apple iPhone showcase website with detailed product information, interactive 3D models, and a seamless shopping experience. Features include product comparison, customization options, and technical specifications.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "tailwindcss",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "threejs",
+        color: "green-text-gradient",
+      },
+    ],
+    image: iphoneClone,
+    source_code_link: "https://github.com/",
+  },
+  {
+    name: "Home Rental Platform",
+    description:
+      "A full-featured home rental platform with property listings, search filters, and booking system. Includes user authentication and payment integration.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "green-text-gradient",
+      },
+      {
         name: "mongodb",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "stripe",
+        color: "blue-text-gradient",
+      },
+    ],
+    image: homeRental,
+    source_code_link: "https://github.com/",
+  },
+  {
+    name: "Admin Dashboard",
+    description:
+      "A comprehensive admin dashboard with user management, analytics, and data visualization. Built with React and modern UI components.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "chartjs",
         color: "green-text-gradient",
       },
       {
@@ -215,49 +366,32 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
+    image: adminDashboard,
     source_code_link: "https://github.com/",
   },
   {
-    name: "Job IT",
+    name: "University AttendanceHub",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "restapi",
-        color: "green-text-gradient",
-      },
-      {
-        name: "scss",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: jobit,
-    source_code_link: "https://github.com/",
-  },
-  {
-    name: "Trip Guide",
-    description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "A comprehensive, real-time attendance tracking platform for educational institutions with role-based access. Features include automated reporting, analytics, messaging system, and offline support built with Next.js, TypeScript, and Supabase.",
     tags: [
       {
         name: "nextjs",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "typescript",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "supabase",
         color: "pink-text-gradient",
       },
+      {
+        name: "postgresql",
+        color: "blue-text-gradient",
+      },
     ],
-    image: tripguide,
+    image: universityAuth,
     source_code_link: "https://github.com/",
   },
 ];
