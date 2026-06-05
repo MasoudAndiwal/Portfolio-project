@@ -9,16 +9,17 @@ const Computers = ({ isMobile }) => {
 
   return (
     <mesh>
-      <hemisphereLight intensity={0.15} groundColor='black' />
+      <hemisphereLight intensity={2.5} groundColor='black' />
+      <ambientLight intensity={0.5} />
       <spotLight
         position={[-20, 50, 10]}
         angle={0.12}
         penumbra={1}
-        intensity={1}
+        intensity={2}
         castShadow
         shadow-mapSize={1024}
       />
-      <pointLight intensity={1} />
+      <pointLight intensity={2} position={[0, 0, 0]} />
       <primitive
         object={computer.scene}
         scale={isMobile ? 0.7 : 0.75}
